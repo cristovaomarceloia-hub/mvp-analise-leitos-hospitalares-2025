@@ -1,6 +1,7 @@
 Leitos hospitalares no Brasil em 2025
 
 Marcelo Cristovão da Cunha · Pós-graduação em Ciência de Dados e Analytics · PUC-Rio
+
 MVP da disciplina Análise de Dados e Boas Práticas
 
 O Sudeste concentrou 35,82% dos leitos SUS do Brasil, a maior participação entre as regiões. Dentro do próprio Sudeste, 58,94% dos leitos estavam vinculados ao SUS, a menor proporção regional. O projeto investiga essa diferença entre volume e proporção com os registros mensais de janeiro a dezembro de 2025.
