@@ -23,7 +23,7 @@ O Norte teve o menor estoque total e a maior proporção de leitos SUS. A difere
 
 Os valores decimais decorrem da média dos estoques mensais. O percentual nacional foi calculado a partir dos totais do país. Os valores foram arredondados apenas para exibição.
 Fonte e dados
-O Ministério da Saúde disponibiliza a base Hospitais e Leitos — 2025 no Portal de Dados Abertos do SUS.
+O Ministério da Saúde disponibiliza a base Hospitais e Leitos (2025) no Portal de Dados Abertos do SUS.
 
 O [CSV utilizado na análise](./leitos_regioes_2025.csv) preserva os 86.147 registros de 7.369 estabelecimentos e reúne seis das 35 colunas originais. Cada linha representa um estabelecimento em uma competência mensal. O arquivo usa UTF-8 e ponto e vírgula como separador.
 
