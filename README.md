@@ -37,4 +37,5 @@ O [CSV utilizado na análise](./leitos_regioes_2025.csv) preserva os 86.147 regi
 | `LEITOS_SUS` | Parcela dos leitos cadastrados vinculada ao SUS |
 
 Limites da análise
+
 Os dados descrevem leitos cadastrados. A base não informa quantas vagas estavam livres ou em funcionamento em determinada data. Como os volumes não foram ajustados pela população, não permitem avaliar a suficiência de leitos por habitante. Uma extensão possível é calcular leitos por 10 mil habitantes com dados populacionais do mesmo período.
