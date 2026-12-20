@@ -1,4 +1,4 @@
-Leitos hospitalares no Brasil em 2025
+*LEITOS HOSPITALARES NO BRASIL EM 2025*
 
 Marcelo Cristovão da Cunha · Pós-graduação em Ciência de Dados e Analytics · PUC-Rio
 
