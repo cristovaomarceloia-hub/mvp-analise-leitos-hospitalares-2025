@@ -7,6 +7,7 @@ MVP da disciplina Análise de Dados e Boas Práticas
 O Sudeste concentrou 35,82% dos leitos SUS do Brasil, a maior participação entre as regiões. Dentro do próprio Sudeste, 58,94% dos leitos estavam vinculados ao SUS, a menor proporção regional. O projeto investiga essa diferença entre volume e proporção com os registros mensais de janeiro a dezembro de 2025.
 Perguntas da análise
 - H1. Como se distribuem os leitos existentes e os vinculados ao SUS entre as cinco regiões brasileiras? Qual é a diferença entre os estoques regionais?
+  
 - H2. Qual é a proporção de leitos SUS no estoque de cada região? Onde essa proporção é maior e menor?
   
 | Região | Média mensal de leitos existentes | Média mensal de leitos SUS | SUS no estoque da região |
