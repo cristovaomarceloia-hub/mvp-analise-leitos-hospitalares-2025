@@ -1,5 +1,7 @@
 **LEITOS HOSPITALARES NO BRASIL EM 2025**
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1VhORquKTVS0oZV--vdK1gAWZo6OmAfeK?usp=sharing)
+
 Marcelo Cristovão da Cunha · Pós-graduação em Ciência de Dados e Analytics · PUC-Rio
 
 **MVP da disciplina Análise de Dados e Boas Práticas**
